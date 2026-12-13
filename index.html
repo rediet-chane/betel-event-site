@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Betel Event, event planner and organizer in Addis Ababa.">
+<link rel="icon" href="img/logo.png">
+<style>body{margin:0}img{max-width:100%}</style>
+<title>Betel Event</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* one column, alternating cream and navy bands */
+:root{--bg:#FBF9F4;--navy:#0B2350;--gold:#C89B3C;--goldtext:#80590F;--light:#E7C56B}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--navy);font:17px/1.65 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,3.4rem)} h2{font-size:clamp(1.7rem,4.5vw,2.4rem)} h3{font-size:1.3rem}
+p{margin:0;max-width:65ch}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:2px solid var(--gold);display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;padding:10px 16px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:12}
+nav a{color:var(--navy);font-weight:700;text-decoration:none;padding:6px 0}
+section{padding-block:56px;scroll-margin-top:56px}
+.in{max-width:960px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:22px}
+.dark{background:var(--navy);color:var(--bg)} .dark h2,.dark h3{color:var(--light)}
+.tag{font-weight:700;color:var(--goldtext);font-size:.95rem} .dark .tag{color:var(--light)}
+.hero{text-align:center} .hero .in{align-items:center} .logo{width:min(320px,75%)}
+figure{margin:0;min-width:0} figure img{display:block;width:100%;height:100%;object-fit:cover;border-radius:12px}
+.wide{aspect-ratio:3/2;width:100%}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.photos{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))} .photos.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.photos figure{aspect-ratio:3/4}.photos.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.photos.two figure{aspect-ratio:3/2}
+@media(max-width:600px){.photos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.item{border-top:3px solid var(--gold);padding-top:12px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center} .pills span{border:2px solid var(--gold);border-radius:30px;padding:6px 18px;font-weight:700}
+.btn{display:inline-block;background:var(--navy);color:var(--bg);border:0;border-radius:30px;padding:12px 26px;font:700 1rem Manrope,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.dark .btn{background:var(--light);color:var(--navy)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center}
+.num{font-size:1.35rem;font-weight:700;user-select:all}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#services">Services</a><a href="#events">Events</a><a href="#partners">Partners</a><a href="#contact">Contact</a></nav>
+
+<section class="hero"><div class="in">
+<img class="logo" src="img/logo.png" alt="Betel logo">
+<div class="tag">Event Planner &amp; Organizer · Addis Ababa</div>
+<h1>Let’s make your event special</h1>
+<p><em>Your Vision · Our Plan · Unforgettable Moments</em></p>
+<a class="btn" href="#contact">Plan your event</a>
+<figure class="wide"><img src="img/team.jpg" alt="The Betel event team at the Selamta 20th anniversary" style="object-position:center" loading="lazy"></figure>
+</div></section>
+
+<section id="about" class="dark"><div class="in">
+<h2>About us</h2>
+<p>Betel Event plans and organizes events from the first idea to the last guest: the proposal, vendors, program flow, guest arrangements and on-site supervision. We plan our own events and also join partner organizers, bringing our ushers with us.</p>
+<h3>Founder: Betelhem Chane</h3>
+<p>Event Manager and Coordinator. Her experience includes the 55th UNECA Session, the 10th African Regional Forum on Sustainable Development, Ethiopia Tamirt 2023, the Lijentye Family &amp; Children Festival, the Adey New Year Expo and the Wemzker building inauguration.</p>
+<figure class="wide"><img src="img/brief.jpg" alt="Team briefing before an event" style="object-position:center 60%" loading="lazy"></figure>
+</div></section>
+
+<section id="services"><div class="in">
+<h2>What we serve</h2>
+<div class="grid"><div class="item"><h3>MC</h3><p>Hosting that keeps the program moving.</p></div><div class="item"><h3>DJ &amp; sound</h3><p>Music and sound for every moment.</p></div><div class="item"><h3>Catering</h3><p>Food and drinks for your guests.</p></div><div class="item"><h3>Coffee ceremony</h3><p>Traditional Ethiopian hospitality.</p></div><div class="item"><h3>LED screen</h3><p>Clear visuals for stage and audience.</p></div><div class="item"><h3>Décor</h3><p>Decoration and venue setup.</p></div><div class="item"><h3>Ushers</h3><p>Guest welcome, registration and protocol.</p></div></div>
+<h3>Events we organize</h3>
+<div class="pills"><span>Anniversaries</span><span>Weddings</span><span>Bazaars</span><span>Inaugurations</span><span>Concerts</span><span>Family programs</span></div>
+<figure class="wide"><img src="img/horti.jpg" alt="Ushers at the Hortiflora Expo" style="object-position:center 40%" loading="lazy"></figure>
+<div class="tag">Ushers at the Hortiflora Expo</div>
+</div></section>
+
+<section id="events" class="dark"><div class="in">
+<div class="tag">Fully coordinated by Betel</div>
+<h2>Selamta Family Project 20th Anniversary</h2>
+<p>Golf Club, Addis Ababa, 15 October 2026. From the client proposal and vendor coordination to on-site supervision, including the MC, ushers, sound, LED screen and photo-booth teams.</p>
+<figure class="wide"><img src="img/crew3.jpg" alt="Event crew at the anniversary backdrop" style="object-position:center" loading="lazy"></figure>
+<div class="photos"><figure class=""><img src="img/tent.jpg" alt="Coordinator at the dining tents" style="object-position:center" loading="lazy"></figure><figure class=""><img src="img/carpet.jpg" alt="Coordinator beside the red carpet" style="object-position:center" loading="lazy"></figure><figure class=""><img src="img/field.jpg" alt="On-site supervision on the lawn" style="object-position:center" loading="lazy"></figure><figure class=""><img src="img/roses.jpg" alt="Hostess offering roses" style="object-position:center 20%" loading="lazy"></figure><figure class=""><img src="img/hosts.jpg" alt="Hostesses in traditional dress" style="object-position:center 60%" loading="lazy"></figure><figure class=""><img src="img/flowers.jpg" alt="Preparing fresh roses" style="object-position:center" loading="lazy"></figure><figure class=""><img src="img/guest.jpg" alt="Coordinator talking with a guest" style="object-position:center" loading="lazy"></figure></div>
+</div></section>
+
+<section id="partners"><div class="in">
+<div class="tag">Partnership</div>
+<h2>With Jan Event Organizer</h2>
+<div class="grid"><div class="item"><h3>Adey Expo 25</h3><p>Member ticketing and vendor control.</p></div><div class="item"><h3>Gud Rah concert</h3><p>Concert ticketing and protocol.</p></div></div>
+<div class="photos two"><figure class=""><img src="img/gudrah.jpg" alt="Ticket checking at the Gud Rah concert" style="object-position:center" loading="lazy"></figure><figure class=""><img src="img/zion.jpg" alt="Event crew in Zion Rebels shirts" style="object-position:center" loading="lazy"></figure></div>
+</div></section>
+
+<section class="dark"><div class="in">
+<div class="tag">Partnership</div>
+<h2>With Semu Event Organizer</h2>
+<div class="grid">
+<div style="display:flex;flex-direction:column;gap:20px"><div class="item"><h3>Marvelous Real Estate</h3><p>Building inauguration: staff, guests, vendors, program flow and on-site operations.</p></div><div class="item"><h3>Base Real Estate</h3><p>Building inauguration: team leadership and on-site coordination.</p></div><div class="item"><h3>Weddings</h3><p>Wedding coordination and smooth program execution.</p></div></div>
+<figure class=""><img src="img/marvel.jpg" alt="Hostess at the Marvelous Real Estate inauguration" style="object-position:center 60%" loading="lazy"></figure>
+</div>
+</div></section>
+
+<section id="contact" class="hero"><div class="in">
+<h2>Partner with Betel</h2>
+<p>We welcome clients who want a complete event and organizers who want a reliable partner with ushers.</p>
+<figure class="wide"><img src="img/signing.jpg" alt="Agreement signing at Lehulum Technologies" style="object-position:center" loading="lazy"></figure>
+<div class="tag">Agreement signing at Lehulum Technologies</div>
+<div class="row"><span class="num"><a href="tel:+251927719131" style="color:inherit">+251 927 719 131</a></span><button class="btn" data-copy="+251927719131">Copy</button></div>
+<div class="row"><span class="num"><a href="tel:+251980223314" style="color:inherit">+251 980 223 314</a></span><button class="btn" data-copy="+251980223314">Copy</button></div>
+<div class="row"><span class="num" style="font-size:1.05rem;overflow-wrap:anywhere"><a href="mailto:betelchane297@gmail.com" style="color:inherit">betelchane297@gmail.com</a></span><button class="btn" data-copy="betelchane297@gmail.com">Copy</button></div>
+<p>Addis Ababa, Ethiopia</p>
+</div></section>
+<script>
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{
+ const pick=()=>{const r=document.createRange();r.selectNodeContents(b.previousElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'};
+ navigator.clipboard?navigator.clipboard.writeText(b.dataset.copy).then(()=>b.textContent='Copied',pick):pick();
+}));
+</script>
+</body>
+</html>
